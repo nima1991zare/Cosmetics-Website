@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Cosmetics-Website"
+type: software
+authors:
+  - family-names: Zare
+    given-names: Nima
+    email: nima1991zare@gmail.com
+    website: "https://nimabuild.podu.dev/"
+repository-code: "https://github.com/nimabuild/Cosmetics-Website"
+url: "https://nimabuild.podu.dev/"
+abstract: "FAMA - Persian online cosmetics store website (RTL). Product catalog, product detail pages, vanilla HTML/CSS/JS - by Nima Zare"
+keywords:
+  - Nima Zare
+  - Full-Stack Developer
+  - Cosmetics-Website
